@@ -1,0 +1,47 @@
+{
+  "tp_counts": [
+    [
+      214,
+      0,
+      0
+    ],
+    [
+      0,
+      43,
+      9
+    ],
+    [
+      0,
+      181,
+      206
+    ]
+  ],
+  "pred_counts": [
+    [
+      673,
+      0,
+      0
+    ],
+    [
+      176,
+      1408,
+      789
+    ],
+    [
+      116,
+      826,
+      884
+    ]
+  ],
+  "scales": [
+    "scale1",
+    "scale2",
+    "scale3"
+  ],
+  "classes": [
+    "class0",
+    "class1",
+    "class2"
+  ],
+  "notes": "tp_counts = matched true positives (per scale x class); pred_counts = surviving predictions (post-threshold and NMS)."
+}

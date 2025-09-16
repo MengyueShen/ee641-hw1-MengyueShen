@@ -1,0 +1,15 @@
+{
+  "stats": {
+    "hm_succ_rg_fail": 185,
+    "rg_succ_hm_fail": 0,
+    "both_fail": 8,
+    "both_succ": 7
+  },
+  "saved": {
+    "hm_succ_rg_fail": 12,
+    "rg_succ_hm_fail": 0,
+    "both_fail": 8
+  },
+  "threshold": 0.1,
+  "success_ratio": 0.8
+}
